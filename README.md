@@ -193,6 +193,10 @@ pyinstaller --onefile --windowed --icon=facesort.ico --name FaceSortPro `
 
 - `pyinstaller` 或其他打包工具。
 
+## 示例图片
+
+<img src="docs/images/demo.png" width="800px" />
+
 ## 作者
 
   Kwan 29153152@qq.com
